@@ -1,0 +1,10 @@
+{
+  "name": "Luna English",
+  "short_name": "Luna",
+  "description": "Fun English phonics learning for kids",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f3ff",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait"
+}

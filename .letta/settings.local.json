@@ -1,0 +1,17 @@
+{
+  "lastAgent": "agent-8b242850-a206-4467-a050-6863351c7f5c",
+  "memoryReminderInterval": null,
+  "reflectionTrigger": "off",
+  "reflectionBehavior": "reminder",
+  "reflectionStepCount": 25,
+  "sessionsByServer": {
+    "api.letta.com": {
+      "agentId": "agent-8b242850-a206-4467-a050-6863351c7f5c",
+      "conversationId": "conv-4c0de716-eb88-4e67-8998-d6134d4da88e"
+    }
+  },
+  "lastSession": {
+    "agentId": "agent-8b242850-a206-4467-a050-6863351c7f5c",
+    "conversationId": "conv-4c0de716-eb88-4e67-8998-d6134d4da88e"
+  }
+}
